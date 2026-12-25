@@ -1,11 +1,11 @@
-# cmeme
+# crememe
 
 Create memes from images, GIFs, animated WebP, and videos (preserving audio) with outlined top/bottom text, color emoji support, and automatic format detection.
 
 ## Install
 
 ```bash
-npm i cmeme@github:shikakuiyayn2477/cmeme
+npm i crememe
 ```
 
 ### Requirements
@@ -19,10 +19,10 @@ npm i cmeme@github:shikakuiyayn2477/cmeme
 
 ```js
 import fs from 'fs';
-import cmeme from 'cmeme';
+import crememe from 'crememe';
 
 const buffer = fs.readFileSync('input.mp4');
-const { buffer: out, ext, mime, isAnimated, hasAudio } = await cmeme(
+const { buffer: out, ext, mime, isAnimated, hasAudio } = await crememe(
   buffers,
   'TOP TEXT',
   'BOTTOM TEXT 😂'
@@ -35,7 +35,7 @@ fs.writeFileSync(`output.${ext}`, out);
 
 ```js
 const fs = require('fs');
-const cmeme = require('cmeme');
+const crememe = crememe('cmeme');
 
 (async () => {
   const buffer = fs.readFileSync('input.jpg');
