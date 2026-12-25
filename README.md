@@ -35,11 +35,11 @@ fs.writeFileSync(`output.${ext}`, out);
 
 ```js
 const fs = require('fs');
-const crememe = crememe('cmeme');
+const crememe = require('crememe');
 
 (async () => {
   const buffer = fs.readFileSync('input.jpg');
-  const { buffer: out, ext } = await cmeme(buffer, 'TOP TEXT', 'BOTTOM TEXT');
+  const { buffer: out, ext } = await crememe(buffer, 'TOP TEXT', 'BOTTOM TEXT');
   fs.writeFileSync(`output.${ext}`, out);
 })();
 ```
