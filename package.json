@@ -27,8 +27,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/shikakuiyayn2477/cmeme.git"
+    "url": "git+https://github.com/iyayn-ajah/cmeme.git"
   },
+  "bugs": {
+    "url": "https://github.com/iyayn-ajah/cmeme/issues"
+  },
+  "homepage": "https://github.com/iyayn-ajah/cmeme#readme",
   "keywords": [
     "meme",
     "sticker",
@@ -43,17 +47,16 @@
   ],
   "license": "MIT",
   "engines": {
-    "node": ">=18"
+    "node": ">=18",
+    "npm": ">=9"
   },
   "scripts": {
-    "dev": "node server.js",
-    "build": "node --check index.js && node --check index.cjs && node --check server.js",
-    "lint": "node --check index.js && node --check index.cjs && node --check server.js",
-    "start": "node server.js"
+    "build": "node --check index.js && node --check index.cjs",
+    "lint": "node --check index.js && node --check index.cjs",
+    "test": "node --test"
   },
   "dependencies": {
     "@napi-rs/canvas": "^0.1.65",
-    "express": "^5.1.0",
     "sharp": "^0.33.5"
   }
 }
