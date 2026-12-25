@@ -26,6 +26,16 @@ const res = await crememe(buffer, "TOP TEXT", "BOTTOM TEXT");
 
 fs.writeFileSync(`output.mp4`, res.buffer);
 ```
+##### Output Example
+```
+{
+  buffer: <Buffer 00 00 00 20 66 74 79 70 69 73 6f 6d 00 00 02 00 69 73 6f 6d 69 73 6f 32 61 76 63 31 6d 70 34 31 00 00 0f d0 6d 6f 6f 76 00 00 00 6c 6d 76 68 64 00 00 ... 199689 more bytes>,
+  isAnimated: true,
+  hasAudio: true,
+  mime: 'video/mp4',
+  ext: 'mp4'
+}
+```
 
 ### CommonJS
 
@@ -40,7 +50,7 @@ const res = await crememe(buffer, "TOP TEXT", "BOTTOM TEXT");
 fs.writeFileSync(`output.png`, res.buffer);
 })();
 ```
-#### Output Example
+##### Output Example
 ```
 {
   buffer: <Buffer 89 50 4e 47 0d 0a 1a 0a 00 00 00 0d 49 48 44 52 00 00 06 40 00 00 04 ae 08 06 00 00 00 9a dd e5 7c 00 00 00 04 73 42 49 54 08 08 08 08 7c 08 64 88 00 ... 2303038 more bytes>,
