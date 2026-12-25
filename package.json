@@ -1,6 +1,6 @@
 {
   "name": "crememe",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Create memes from images, GIFs, animated WebP, and videos (preserving audio) with top/bottom text and emoji support.",
   "type": "module",
   "main": "./index.cjs",
@@ -27,12 +27,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/iyayn-ajah/cmeme.git"
+    "url": "git+https://github.com/iyayn-ajah/crememe.git"
   },
   "bugs": {
-    "url": "https://github.com/iyayn-ajah/cmeme/issues"
+    "url": "https://github.com/iyayn-ajah/crememe/issues"
   },
-  "homepage": "https://github.com/iyayn-ajah/cmeme#readme",
+  "homepage": "https://github.com/iyayn-ajah/crememe#readme",
   "keywords": [
     "meme",
     "sticker",
