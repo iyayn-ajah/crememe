@@ -1,0 +1,59 @@
+{
+  "name": "crememe",
+  "version": "1.0.0",
+  "description": "Create memes from images, GIFs, animated WebP, and videos (preserving audio) with top/bottom text and emoji support.",
+  "type": "module",
+  "main": "./index.cjs",
+  "module": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./index.d.ts",
+        "default": "./index.js"
+      },
+      "require": {
+        "types": "./index.d.cts",
+        "default": "./index.cjs"
+      }
+    }
+  },
+  "files": [
+    "index.js",
+    "index.cjs",
+    "index.d.ts",
+    "index.d.cts",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shikakuiyayn2477/cmeme.git"
+  },
+  "keywords": [
+    "meme",
+    "sticker",
+    "canvas",
+    "nodejs",
+    "javascript",
+    "typescript",
+    "webp",
+    "gif",
+    "mp4",
+    "emoji"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node --check index.js && node --check index.cjs && node --check server.js",
+    "lint": "node --check index.js && node --check index.cjs && node --check server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65",
+    "express": "^5.1.0",
+    "sharp": "^0.33.5"
+  }
+}
