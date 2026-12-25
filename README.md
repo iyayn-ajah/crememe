@@ -40,7 +40,7 @@ const res = await crememe(buffer, "TOP TEXT", "BOTTOM TEXT");
 fs.writeFileSync(`output.png`, res.buffer);
 })();
 ```
-# Output Example
+#### Output Example
 ```
 {
   buffer: <Buffer 89 50 4e 47 0d 0a 1a 0a 00 00 00 0d 49 48 44 52 00 00 06 40 00 00 04 ae 08 06 00 00 00 9a dd e5 7c 00 00 00 04 73 42 49 54 08 08 08 08 7c 08 64 88 00 ... 2303038 more bytes>,
